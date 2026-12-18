@@ -2,6 +2,12 @@
 
 Official public distribution repository for the installable HURAM DSS Android demonstration app. Website source code is maintained separately in a private repository.
 
+## Introduction video
+
+https://github.com/user-attachments/assets/7d92b6b9-799f-4f76-815a-9c86c80d5e3f
+
+[Watch on YouTube](https://youtu.be/5Z9cHgeSDws) · [More HURAM videos on YouTube](https://www.youtube.com/channel/UCvhdhglG0ZLU3hnUopMNrnA/videos) · [Download the MP4 (720p, 9.2 MB)](https://github.com/huramdss/huram-android-releases/releases/download/v1.0.0-demo/huram-dss-introduction-720p.mp4)
+
 ## Download
 
 [Download HURAM DSS 1.0.0 for ARM64](https://github.com/huramdss/huram-android-releases/releases/download/v1.0.0-demo/HURAM-1.0.0-arm64-v8a-release.apk) · [Release notes](https://github.com/huramdss/huram-android-releases/releases/tag/v1.0.0-demo)
